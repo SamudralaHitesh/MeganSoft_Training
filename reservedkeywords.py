@@ -50,3 +50,22 @@ AGE = 30
 print(age)
 print(Age)
 print(AGE)
+
+
+
+""" dos
+
+
+1. Start variable names with a letter or underscore.
+2. Use meaningful variable names.
+3. Use letters, numbers and underscores.
+4. Variables are case-sensitive.
+
+
+
+ and donts of reserve keywords
+
+1. Don't start variable names with numbers.
+2. Don't use spaces in variable names.
+3. Don't use special characters like @, $, %.
+4. Don't use Python keywords as variable names."""
